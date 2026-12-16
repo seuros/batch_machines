@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.6](https://github.com/seuros/batch_machines/compare/batch_machines/v0.5.5...batch_machines/v0.5.6) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** require feedback-machines 0.8 and matryona-machines 0.7 ([da68563](https://github.com/seuros/batch_machines/commit/da68563b771aca4f2b563758f30982a698333b01))
+
 ## [0.5.5](https://github.com/seuros/batch_machines/compare/batch_machines/v0.5.4...batch_machines/v0.5.5) (2026-11-24)
 
 
