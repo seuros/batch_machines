@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 require 'bundler/gem_tasks'
-require 'rake/testtask'
 require 'rb_sys/extensiontask'
+require 'shellwords'
 GEMSPEC = Gem::Specification.load('batch_machines.gemspec')
 SUPPORTED_NATIVE_PLATFORMS = %w[
   arm64-darwin
@@ -24,10 +24,13 @@ if ENV.key?('RUBY_TARGET')
   host_binary = "#{native_ext.lib_dir}/#{native_ext.name}.#{RbConfig::CONFIG['DLEXT']}"
   Rake::Task[host_binary].clear_prerequisites if Rake::Task.task_defined?(host_binary)
 end
-Rake::TestTask.new(:test => :compile) do |test|
-  test.libs << 'lib'
-  test.pattern = 'test/**/*_test.rb'
+
+desc 'Compile the native extension and run the Ruby tests with padded_cell'
+task test: :compile do
+  files = ENV.fetch('TEST', '').split(',')
+  sh 'padded_cell', *files, *Shellwords.split(ENV.fetch('TESTOPTS', ''))
 end
+
 task :rbs do
   sh 'rbs', '-I', 'sig', 'validate'
 end
