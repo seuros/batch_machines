@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/seuros/batch_machines/compare/batch-machines-v0.8.0...batch-machines-v0.8.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([d5f0bb6](https://github.com/seuros/batch_machines/commit/d5f0bb6023529f5b4d9984ec4525407a18b4e05f))
+
 ## [0.8.0](https://github.com/seuros/batch_machines/compare/batch-machines-v0.7.0...batch-machines-v0.8.0) (2026-11-24)
 
 
