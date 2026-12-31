@@ -95,15 +95,15 @@ checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
 
 [[package]]
 name = "feedback-machines"
-version = "0.8.0"
+version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad3666266c28d9c001278203d4966a86e0a5be38218c7a9deb5655755a0f94ab"
+checksum = "0b0e5a199e74a5113f636d1e1730c4a3eb340da441ba2d9fda9c0dc35aa3fedd"
 
 [[package]]
 name = "flow-machines"
-version = "0.4.1"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "762c59df44265a4181afd1ee4bd1f4a0b87b954b71cbd1bb128f3cbcaaccfac4"
+checksum = "7d8c7d3784eff5a7d2b3f61de56e3bfcd56864500cd73b3d46b4a3bcaf7e5cfd"
 
 [[package]]
 name = "glob"
