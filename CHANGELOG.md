@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.6](https://github.com/seuros/batch_machines/compare/batch_machines/v0.5.5...batch_machines/v0.5.6) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the feedback-machines floor to 0.9.0 and the flow-machines floor to 0.4.2 ([07c6e90](https://github.com/seuros/batch_machines/commit/07c6e90db87d083a8c4d421deb2a4ec0bebf703b))
+* **deps:** require feedback-machines 0.8 and matryona-machines 0.7 ([da68563](https://github.com/seuros/batch_machines/commit/da68563b771aca4f2b563758f30982a698333b01))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([d5f0bb6](https://github.com/seuros/batch_machines/commit/d5f0bb6023529f5b4d9984ec4525407a18b4e05f))
+
 ## [0.5.5](https://github.com/seuros/batch_machines/compare/batch_machines/v0.5.4...batch_machines/v0.5.5) (2026-11-24)
 
 
